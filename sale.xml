@@ -228,25 +228,25 @@
         <record model="babi.expression" id="sale_line_city">
             <field name="ttype">char</field>
             <field name="model" search="[('name','=','sale.line')]"/>
-            <field name="expression">o.sale.invoice_address.city</field>
+            <field name="expression">o.sale.invoice_address and o.sale.invoice_address.city</field>
             <field name="name">City</field>
         </record>
         <record model="babi.expression" id="sale_line_zip">
             <field name="ttype">char</field>
             <field name="model" search="[('name','=','sale.line')]"/>
-            <field name="expression">o.sale.invoice_address.postal_code</field>
+            <field name="expression">o.sale.invoice_address and o.sale.invoice_address.postal_code</field>
             <field name="name">Zip</field>
         </record>
         <record model="babi.expression" id="sale_line_region">
             <field name="ttype">char</field>
             <field name="model" search="[('name','=','sale.line')]"/>
-            <field name="expression">o.sale.invoice_address.subdivision and o.sale.invoice_address.subdivision.rec_name</field>
+            <field name="expression">o.sale.invoice_address and o.sale.invoice_address.subdivision and o.sale.invoice_address.subdivision.rec_name</field>
             <field name="name">State/Region</field>
         </record>
         <record model="babi.expression" id="sale_line_country">
             <field name="ttype">char</field>
             <field name="model" search="[('name','=','sale.line')]"/>
-            <field name="expression">o.sale.invoice_address.country and o.sale.invoice_address.country.rec_name</field>
+            <field name="expression">o.sale.invoice_address and o.sale.invoice_address.country and o.sale.invoice_address.country.rec_name</field>
             <field name="name">Country</field>
         </record>
         <record model="babi.expression" id="sale_line_currency">
