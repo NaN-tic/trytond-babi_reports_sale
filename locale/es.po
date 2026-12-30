@@ -513,3 +513,19 @@ msgstr "Ventas por Año - Tercero - Mes"
 msgctxt "model:babi.report,name:sale_year_paymenttype"
 msgid "Sales by Year - Payment Type"
 msgstr "Ventas por Año - Tipo de pago"
+
+msgctxt "model:babi.dimension.column,name:"
+msgid "Salesman"
+msgstr "Comercial"
+
+msgctxt "model:babi.expression,name:sale_sale_margin"
+msgid "Margin"
+msgstr "Margen"
+
+msgctxt "model:babi.expression,name:sale_sale_margin_percent"
+msgid "Margin Percent"
+msgstr "Porcentaje de margen"
+
+msgctxt "model:babi.expression,name:sale_sale_shop"
+msgid "Shop"
+msgstr "Tienda"

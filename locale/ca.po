@@ -517,3 +517,15 @@ msgstr "Vendes per Any - Tercer - Mes"
 msgctxt "model:babi.report,name:sale_year_paymenttype"
 msgid "Sales by Year - Payment Type"
 msgstr "Vendes per Any - Tipus de pagament"
+
+msgctxt "model:babi.expression,name:sale_sale_margin"
+msgid "Margin"
+msgstr "Marge"
+
+msgctxt "model:babi.expression,name:sale_sale_margin_percent"
+msgid "Margin Percent"
+msgstr "Percentatge de marge"
+
+msgctxt "model:babi.expression,name:sale_sale_shop"
+msgid "Shop"
+msgstr "Botiga"
